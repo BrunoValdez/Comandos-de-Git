@@ -25,7 +25,11 @@ COMANDOS DE GIT
 12. une el comando git add y git commit en uno solo:
     git commit -am 
 
-CASO 1: Se usa para crear copias de seguridad y poder restaurar codigo
-CASO 2: se usa para crear ramas que permiten modificar el codigo que tenga desplegado si generar ningun error
-CASO 3: permite trabajar de manera colaborativa con otros programadores en tiempo real y unificar los proyectos de manera optima
-CASO 4: permite subir mi respositorio a github y poder publicarlo en la web de manera simple y rapido
+CASO 1: 
+Se usa para crear copias de seguridad y poder restaurar codigo
+CASO 2: 
+se usa para crear ramas que permiten modificar el codigo que tenga desplegado si generar ningun error
+CASO 3: 
+permite trabajar de manera colaborativa con otros programadores en tiempo real y unificar los proyectos de manera optima
+CASO 4: 
+permite subir mi respositorio a github y poder publicarlo en la web de manera simple y rapido
