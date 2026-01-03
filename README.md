@@ -16,7 +16,7 @@ COMANDOS DE GIT
     git commit --amend 
 8. se utuliza para crear ramas dentro de un commit despues de la b( sigue el nombre de la rama):
     git checkout -b rama-heroes 
-9. 
+9. sirve para regresar a la rama master 
     git checkout master
 10. borra la rama creada "rama-heroes":
     git branch -d rama-heroes 
